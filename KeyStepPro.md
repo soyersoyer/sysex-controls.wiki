@@ -8,8 +8,10 @@ IO  hw:3,0,0  KeyStep Pro MIDI 1
 
 ```
 
-## lsusb -v -d 1c75:
 
+## lsusb -v -d 1c75:
+<details>
+<summary>lsusb -v -d 1c75:</summary>
 ```
 Bus 003 Device 014: ID 1c75:0218 Arturia KeyStep Pro
 Couldn't open device, some information will be missing
@@ -165,8 +167,10 @@ Device Descriptor:
           baAssocJackID( 0)       3
 
 ```
-
+</details>
 ## MCC, open controller, SysEX log: 
+<details>
+<summary>MCC, open controller, SysEX log </summary>
 
 ```
 Out:  F0  7E  7F  06  01  F7  |  Sysex
@@ -556,9 +560,10 @@ Out:  F0  00  20  6B  7F  42  01  00  41  6E  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  1C  00  F7  |  Sysex
 
 ```
-
+</details>
 ## Project 1 recall
-
+<details>
+<summary>Project 1 recall</summary>
 ```
  In:  F0  00  20  6B  7F  42  0C  01  6D  03  7C  0E  02  31  10  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  1C  00  F7  |  Sysex
@@ -6177,4 +6182,4 @@ Out:  F0  00  20  6B  7F  42  0B  01  6D  03  7E  01  03  31  10  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  1C  00  F7  |  Sysex
 Out:  F0  00  20  6B  7F  42  0B  01  6E  03  7E  01  01  31  10  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  0C  01  6E  03  7E  01  01  31  10  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  F7  |  Sysex
- In:  F0  00  20  6B  7F  42 aaaaaaaa
+ In:  F0  00  20  6B  7F  42 
