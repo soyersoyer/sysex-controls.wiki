@@ -1,6 +1,8 @@
 # KeyStep Pro
 
-## amidi -l
+<details>
+
+<summary>amidi -l</summary>
 
 ```
 Dir Device    Name
@@ -8,8 +10,8 @@ IO  hw:3,0,0  KeyStep Pro MIDI 1
 
 ```
 
+</details>
 
-## lsusb -v -d 1c75:
 
 <details>
 
@@ -173,7 +175,6 @@ Device Descriptor:
 
 </details>
 
-## MCC, open controller, SysEX log: 
 
 <details>
 
@@ -568,8 +569,6 @@ Out:  F0  00  20  6B  7F  42  01  00  41  6E  F7  |  Sysex
 
 ```
 </details>
-
-## Project 1 recall
 
 <details>
 
@@ -6191,4 +6190,4 @@ Out:  F0  00  20  6B  7F  42  0B  01  6D  03  7E  01  02  31  10  F7  |  Sysex
 Out:  F0  00  20  6B  7F  42  0B  01  6D  03  7E  01  03  31  10  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  0C  01  6D  03  7E  01  03  31  10  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  1C  00  F7  |  Sysex
-Out:  F0  00  20  6B  7F  42  0B  01  6E  03  7E  01  01  31  10  F7  
+Out:  F0  00  20  6B  7F  42  0B  01  6E  03  7E  01  01  31  10  
