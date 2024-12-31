@@ -168,8 +168,11 @@ Device Descriptor:
 
 ```
 </details>
+
 ## MCC, open controller, SysEX log: 
+
 <details>
+
 <summary>MCC, open controller, SysEX log </summary>
 
 ```
@@ -561,9 +564,13 @@ Out:  F0  00  20  6B  7F  42  01  00  41  6E  F7  |  Sysex
 
 ```
 </details>
+
 ## Project 1 recall
+
 <details>
+
 <summary>Project 1 recall</summary>
+
 ```
  In:  F0  00  20  6B  7F  42  0C  01  6D  03  7C  0E  02  31  10  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  1C  00  F7  |  Sysex
@@ -6180,6 +6187,4 @@ Out:  F0  00  20  6B  7F  42  0B  01  6D  03  7E  01  02  31  10  F7  |  Sysex
 Out:  F0  00  20  6B  7F  42  0B  01  6D  03  7E  01  03  31  10  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  0C  01  6D  03  7E  01  03  31  10  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  F7  |  Sysex
  In:  F0  00  20  6B  7F  42  1C  00  F7  |  Sysex
-Out:  F0  00  20  6B  7F  42  0B  01  6E  03  7E  01  01  31  10  F7  |  Sysex
- In:  F0  00  20  6B  7F  42  0C  01  6E  03  7E  01  01  31  10  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  7F  F7  |  Sysex
- In:  F0  00  20  6B  7F  42 
+Out:  F0  00  20  6B  7F  42  0B  01  6E  03  7E  01  01  31  10  F7  |  Syse
