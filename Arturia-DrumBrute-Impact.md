@@ -1,4 +1,4 @@
-# Arturia DrumBrut
+# Arturia DrumBrute Impact
 
 <details>
 
