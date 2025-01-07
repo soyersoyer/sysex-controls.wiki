@@ -1,4 +1,3 @@
-# Arturia DrumBrute Impact
 
 <details>
 
