@@ -1,4 +1,3 @@
-# KeyStep Pro
 
 <details>
 
